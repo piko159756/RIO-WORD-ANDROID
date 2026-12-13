@@ -43,4 +43,3 @@ jobs:
         with:
           name: RIO-WORD-APK
           path: RIO_WORD_Android/app/build/outputs/apk/debug/*.apk
-concurrency: 
